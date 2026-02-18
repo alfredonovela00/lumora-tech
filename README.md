@@ -1,0 +1,2 @@
+# lumora-tech
+# Lumora Tech 🌐  Website oficial da Lumora Tech, desenvolvido para apresentar soluções digitais modernas, com conteúdo bilíngue (PT/EN), integração de pagamentos locais e internacionais, e design responsivo.  ## 🚀 Funcionalidades - Conteúdo bilíngue (Português e Inglês) - Integração com sistemas de pagamento (Mpesa, eMola, BIM, Stripe) - Layout responsivo e otimizado para SEO - Pré-visualizações animadas e integração com WhatsApp - Estrutura modular para fácil manutenção e escalabilidade  ## 📂 Estrutura do Projeto
